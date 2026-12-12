@@ -1,0 +1,172 @@
+/* Base Styles & Resets */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'VT323', monospace;
+    background-color: #2b2b2b;
+    color: #ffffff;
+    line-height: 1.6;
+    background-image: linear-gradient(rgba(43, 43, 43, 0.9), rgba(43, 43, 43, 0.9)), url('https://www.transparenttextures.com/patterns/cubes.png');
+}
+
+.pixel-text {
+    font-family: 'Press Start 2P', cursive;
+    text-shadow: 4px 4px 0px #000000;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background-color: #1a1a1a;
+    border-bottom: 4px solid #3c3c3c;
+}
+
+.logo {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 1.2rem;
+    color: #4C9A2A; /* Creeper Green */
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: #aaaaaa;
+    text-decoration: none;
+    font-size: 1.4rem;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 6rem 1rem;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-container {
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.4;
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    color: #cccccc;
+    margin-bottom: 3rem;
+}
+
+/* Minecraft Style Button */
+.mc-button {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 1rem;
+    color: #ffffff;
+    background-color: #3C8527; /* Grass top */
+    padding: 20px 40px;
+    border: 4px solid #1A4011;
+    border-top-color: #5CBA3C;
+    border-left-color: #5CBA3C;
+    cursor: pointer;
+    box-shadow: 0 8px 0 #204B14, inset 0 -4px 0 rgba(0,0,0,0.2);
+    transition: all 0.1s;
+    text-transform: uppercase;
+}
+
+.mc-button:hover {
+    background-color: #469a2d;
+}
+
+.mc-button:active {
+    transform: translateY(8px);
+    box-shadow: 0 0px 0 #204B14, inset 0 -4px 0 rgba(0,0,0,0.2);
+}
+
+.alt-os {
+    margin-top: 1.5rem;
+    font-size: 1.2rem;
+    color: #888888;
+}
+
+.alt-os a {
+    color: #4C9A2A;
+    text-decoration: none;
+}
+
+.alt-os a:hover {
+    text-decoration: underline;
+}
+
+/* Features Section */
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 4rem 5%;
+    flex-wrap: wrap;
+    background-color: #1f1f1f;
+    border-top: 4px solid #3c3c3c;
+}
+
+.feature-card {
+    background-color: #3a3a3a;
+    padding: 2rem;
+    border: 4px solid #1a1a1a;
+    border-top-color: #5a5a5a;
+    border-left-color: #5a5a5a;
+    width: 300px;
+    text-align: center;
+}
+
+.feature-card .icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.feature-card h3 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    color: #E2C044; /* Gold */
+}
+
+.feature-card p {
+    font-size: 1.3rem;
+    color: #dddddd;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #111111;
+    color: #666666;
+    font-size: 1.2rem;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .pixel-text { font-size: 1.5rem !important; }
+    .mc-button { padding: 15px 20px; font-size: 0.8rem; }
+    .nav-links { display: none; /* Hide on mobile for simplicity */ }
+}
